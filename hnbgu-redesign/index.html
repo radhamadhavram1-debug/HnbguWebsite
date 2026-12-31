@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HNBGU university website redesign concept">
+    <title>Home | HNBGU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">
+                <span class="brand-mark">H</span>HNBGU
+            </a>
+            <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="index.html#university">University</a>
+                <a href="schools.html">Schools</a>
+                <a href="admission.html">Admission</a>
+                <a href="examination.html">Examination</a>
+                <a href="online-facility.html">Online Facility</a>
+            </nav>
+            <a class="btn header-login" href="online-facility.html">Student Login ↗</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <div class="eyebrow">A university of knowledge · Uttarakhand</div>
+                    <h1>Welcome to <span>HNBGU</span></h1>
+                    <p>Discover knowledge, explore opportunities and shape your future at Hemvati Nandan Bahuguna Garhwal University.</p>
+                    <div class="hero-actions">
+                        <a class="btn" href="admission.html">Apply for Admission ↗</a>
+                        <a class="btn btn-outline" href="online-facility.html">Student Login</a>
+                    </div>
+                </div>
+                <div class="hero-photo">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=85" alt="University campus building">
+                    <div class="photo-caption">
+                        Learning. Discovery. Progress.
+                        <span>Srinagar · Uttarakhand</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="grid grid-4">
+                    <a class="card feature-card" href="admission.html">
+                        <div class="icon-box">✦</div>
+                        <h3>Admission</h3>
+                        <p>Explore programmes and apply.</p>
+                        <span class="arrow-link">Explore admissions →</span>
+                    </a>
+                    <a class="card feature-card" href="examination.html">
+                        <div class="icon-box">▤</div>
+                        <h3>Examination</h3>
+                        <p>Datesheets, admit cards and updates.</p>
+                        <span class="arrow-link">View examination →</span>
+                    </a>
+                    <a class="card feature-card" href="examination.html">
+                        <div class="icon-box">✓</div>
+                        <h3>Results</h3>
+                        <p>Find result announcements.</p>
+                        <span class="arrow-link">Check results →</span>
+                    </a>
+                    <a class="card feature-card" href="notice.html">
+                        <div class="icon-box">♙</div>
+                        <h3>Recruitment</h3>
+                        <p>Career and vacancy notices.</p>
+                        <span class="arrow-link">View opportunities →</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-soft">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">Stay informed</div>
+                        <h2>Latest Updates</h2>
+                        <p>Important announcements from the university</p>
+                    </div>
+                    <a class="arrow-link" href="notice.html">View all notices →</a>
+                </div>
+                <div class="tabs" data-tab-group="home-updates">
+                    <button class="tab active" data-tab="Admission">Admission</button>
+                    <button class="tab" data-tab="Examination">Examination</button>
+                    <button class="tab" data-tab="Recruitment">Recruitment</button>
+                    <button class="tab" data-tab="Tender">Tender</button>
+                </div>
+                <div class="notice-list" id="home-notices"></div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <div class="eyebrow">Explore our campuses</div>
+                        <h2>Learn across Garhwal</h2>
+                        <p>Discover the university's campus locations.</p>
+                    </div>
+                </div>
+                <div class="grid grid-3">
+                    <article class="card campus-card">
+                        <img src="https://images.unsplash.com/photo-1564981797816-1043664bf78d?auto=format&fit=crop&w=900&q=80" alt="Srinagar campus">
+                        <div class="card-body">
+                            <h3>Srinagar Campus</h3>
+                            <p>University's main academic hub.</p>
+                        </div>
+                    </article>
+                    <article class="card campus-card">
+                        <img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=900&q=80" alt="Pauri campus">
+                        <div class="card-body">
+                            <h3>Pauri Campus</h3>
+                            <p>A setting for learning and research.</p>
+                        </div>
+                    </article>
+                    <article class="card campus-card">
+                        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=900&q=80" alt="Tehri campus">
+                        <div class="card-body">
+                            <h3>Tehri Campus</h3>
+                            <p>Academic opportunities in the hills.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="university">
+            <div class="container split">
+                <article class="card message-card">
+                    <div class="eyebrow">Leadership message</div>
+                    <div class="quote-mark">“</div>
+                    <h2 style="font-size:22px;margin:0 0 10px">Message from the Vice-Chancellor</h2>
+                    <p>Our aim is to nurture curious minds, encourage meaningful research and create opportunities that contribute to society.</p>
+                    <p style="font-weight:700;color:var(--green);margin-top:17px">Office of the Vice-Chancellor</p>
+                </article>
+                <article class="card">
+                    <div class="eyebrow">About the university</div>
+                    <h2 style="font-size:22px;margin:7px 0 10px">Rooted in the Himalayas. Focused on the future.</h2>
+                    <p>Hemvati Nandan Bahuguna Garhwal University is a central university in Uttarakhand. It brings together diverse academic disciplines, research and a vibrant learning community.</p>
+                    <a class="arrow-link" href="schools.html">Explore schools and departments →</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Contact Us</h3>
+                    <p>Hemvati Nandan Bahuguna Garhwal University</p>
+                    <p>Srinagar, Uttarakhand, India</p>
+                    <p>Email: info@hnbgu.ac.in</p>
+                    <p>Phone: +91-00000-00000</p>
+                </div>
+                <div>
+                    <h3>Important Links</h3>
+                    <a href="admission.html">Admissions 2026–27</a>
+                    <a href="examination.html">Examination & Results</a>
+                    <a href="notice.html">Latest Notices</a>
+                    <a href="schools.html">Schools & Departments</a>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <a href="online-facility.html">Student Portal</a>
+                    <a href="online-facility.html">Online Library</a>
+                    <a href="online-facility.html">Recruitment</a>
+                    <a href="department.html">Department of IT</a>
+                </div>
+            </div>
+            <div class="copyright">Copyright © HNBGU · Website redesign concept · 2026</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+
+
+

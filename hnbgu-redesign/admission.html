@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HNBGU university website redesign concept">
+    <title>Admission | HNBGU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html"><span class="brand-mark">H</span>HNBGU</a>
+            <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="index.html#university">University</a>
+                <a href="schools.html">Schools</a>
+                <a href="admission.html">Admission</a>
+                <a href="examination.html">Examination</a>
+                <a href="online-facility.html">Online Facility</a>
+            </nav>
+            <a class="btn header-login" href="online-facility.html">Student Login ↗</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <div class="eyebrow">Your next chapter starts here</div>
+                <h1>Admission 2026–27</h1>
+                <p>Explore programmes and find admission updates in one place.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <input class="search" id="admission-search" placeholder="Search programmes or notices…">
+
+                <div class="grid grid-4" style="margin-top:23px">
+                    <article class="card admission-card" data-search="undergraduate ug admission">
+                        <span class="tag">UNDERGRADUATE</span>
+                        <h3>UG Admission</h3>
+                        <p>Explore undergraduate programmes and eligibility.</p>
+                        <div class="deadline">Illustrative last date: 30 June 2026</div>
+                        <a class="btn" href="online-facility.html">Apply Now ↗</a>
+                    </article>
+                    <article class="card admission-card" data-search="postgraduate pg admission">
+                        <span class="tag">POSTGRADUATE</span>
+                        <h3>PG Admission</h3>
+                        <p>Take the next step with postgraduate study.</p>
+                        <div class="deadline">Illustrative last date: 15 July 2026</div>
+                        <a class="btn" href="online-facility.html">Apply Now ↗</a>
+                    </article>
+                    <article class="card admission-card" data-search="btech engineering admission">
+                        <span class="tag">ENGINEERING</span>
+                        <h3>B.Tech Admission</h3>
+                        <p>Build skills for technology and innovation.</p>
+                        <div class="deadline">Illustrative last date: 20 July 2026</div>
+                        <a class="btn" href="online-facility.html">Apply Now ↗</a>
+                    </article>
+                    <article class="card admission-card" data-search="phd doctoral research admission">
+                        <span class="tag">RESEARCH</span>
+                        <h3>PhD Admission</h3>
+                        <p>Advance knowledge through research.</p>
+                        <div class="deadline">Illustrative last date: 31 July 2026</div>
+                        <a class="btn" href="online-facility.html">Apply Now ↗</a>
+                    </article>
+                </div>
+
+                <div class="section-head" style="margin-top:48px">
+                    <div>
+                        <div class="eyebrow">Helpful resources</div>
+                        <h2>Admission Documents</h2>
+                    </div>
+                </div>
+                <div class="doc-buttons">
+                    <button class="btn btn-light demo-download">Prospectus PDF ↓</button>
+                    <button class="btn btn-light demo-download">Fee Structure ↓</button>
+                    <button class="btn btn-light demo-download">Hostel Brochure ↓</button>
+                </div>
+
+                <div class="section-head" style="margin-top:48px">
+                    <div>
+                        <div class="eyebrow">Announcements</div>
+                        <h2>Admission Notices</h2>
+                    </div>
+                </div>
+                <div class="filter-bar" data-filter-group="admission">
+                    <button class="filter-btn active" data-filter="All">All</button>
+                    <button class="filter-btn" data-filter="UG">UG</button>
+                    <button class="filter-btn" data-filter="PG">PG</button>
+                    <button class="filter-btn" data-filter="B.Tech">B.Tech</button>
+                    <button class="filter-btn" data-filter="PhD">PhD</button>
+                </div>
+                <div class="notice-list" id="admission-notices"></div>
+                <p class="small-note">Demonstration content only. Confirm dates, eligibility and documents through official HNBGU channels.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Contact Us</h3>
+                    <p>Hemvati Nandan Bahuguna Garhwal University</p>
+                    <p>Srinagar, Uttarakhand, India</p>
+                    <p>Email: info@hnbgu.ac.in</p>
+                    <p>Phone: +91-00000-00000</p>
+                </div>
+                <div>
+                    <h3>Important Links</h3>
+                    <a href="admission.html">Admissions 2026–27</a>
+                    <a href="examination.html">Examination & Results</a>
+                    <a href="notice.html">Latest Notices</a>
+                    <a href="schools.html">Schools & Departments</a>
+                </div>
+                <div>
+                    <h3>Quick Links</h3>
+                    <a href="online-facility.html">Student Portal</a>
+                    <a href="online-facility.html">Online Library</a>
+                    <a href="online-facility.html">Recruitment</a>
+                    <a href="department.html">Department of IT</a>
+                </div>
+            </div>
+            <div class="copyright">Copyright © HNBGU · Website redesign concept · 2026</div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
